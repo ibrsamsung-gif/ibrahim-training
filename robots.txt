@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ibrsamsung-gif.github.io/ibrahim-khalaf-cv/sitemap.xml
